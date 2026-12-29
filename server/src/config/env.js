@@ -22,7 +22,7 @@ export const env = {
   cookieSecure: process.env.COOKIE_SECURE === 'true' || process.env.NODE_ENV === 'production',
   ai: {
     provider: process.env.AI_PROVIDER || 'openai',
-    apiKey: process.env.AI_API_KEY || '',
+    apiKey: isTest ? '' : (process.env.AI_API_KEY || ''),
     model: process.env.AI_MODEL || 'gpt-4o-mini',
     baseUrl: process.env.AI_BASE_URL || '',
   },
