@@ -1,0 +1,14 @@
+{
+  "name": "chronova",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CHRONOVA — Personal Productivity & Time Management Platform",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start:server": "npm --prefix server start",
+    "test:server": "npm --prefix server test",
+    "lint:client": "npm --prefix client run lint"
+  }
+}

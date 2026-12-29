@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 262 83% 54%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 214 32% 93%;
+    --secondary-foreground: 222 47% 15%;
+
+    --muted: 214 32% 94%;
+    --muted-foreground: 215 16% 45%;
+
+    --accent: 256 60% 95%;
+    --accent-foreground: 262 83% 44%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 158 64% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 45%;
+    --warning-foreground: 0 0% 100%;
+
+    --info: 217 91% 53%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 214 25% 89%;
+    --input: 214 25% 87%;
+    --ring: 262 83% 54%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-border: 214 25% 90%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 224 44% 6%;
+    --foreground: 213 31% 94%;
+
+    --card: 222 39% 10%;
+    --card-foreground: 213 31% 94%;
+
+    --popover: 222 39% 11%;
+    --popover-foreground: 213 31% 94%;
+
+    --primary: 263 85% 66%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 221 31% 16%;
+    --secondary-foreground: 213 31% 92%;
+
+    --muted: 221 31% 14%;
+    --muted-foreground: 215 18% 60%;
+
+    --accent: 263 45% 18%;
+    --accent-foreground: 263 85% 78%;
+
+    --destructive: 0 72% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 160 84% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 52%;
+    --warning-foreground: 222 47% 11%;
+
+    --info: 217 91% 62%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 220 26% 18%;
+    --input: 220 26% 19%;
+    --ring: 263 85% 66%;
+
+    --sidebar-background: 223 43% 8%;
+    --sidebar-border: 220 28% 15%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+}
+
+/* Refined custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-muted-foreground/40;
+}

@@ -1,0 +1,14 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: chronova-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - chronova_mongo_data:/data/db
+    environment:
+      MONGO_INITDB_DATABASE: chronova
+
+volumes:
+  chronova_mongo_data:
